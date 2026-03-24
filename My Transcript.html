@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Transceript|Agbor Emmanuel Ayum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Academic Transcript</h1>
+            <p>First semester Results</p>
+        </header>
+
+        <section class="profile">
+            <h2>Student Information</h2>
+            <p><Strong>Name:</Strong>Agbor Emmanuel Ayum</p>
+            <p><strong>Department:</strong>Computer Engineering</p>
+            <p><strong>Option:</strong>Software Engineering</p>
+            <p><strong>Institution:</strong>HIBMAT UNIVERSITY INSTITUTE OF BUEA</p>
+        </section>
+
+        <section class="actions">
+            <a href="TRANSCRIPT.pdf" download class="btn download-btn">
+                download Transcript
+
+            </a>
+
+            <button class="btn view-btn"
+            onclick="toggleviewer()"
+            View Transcript
+        </button>
+        </section>
+        <section id="viewersection" class="viewerhidden">
+            <iframe src="TRANSCRIPT.pdf"></iframe>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
